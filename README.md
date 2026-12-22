@@ -1,48 +1,63 @@
-# TaskFlow – Java GUI Automation Testing
+# Web Application Testing with Selenium WebDriver
 
 ## 1. Project Overview
-TaskFlow is a Java Swing desktop application for task management. This project demonstrates GUI automation testing using AssertJ Swing, JUnit 5 and Maven.
+
+This project demonstrates automated testing of a To-do List web application using Selenium WebDriver.
+
+The application allows users to add, complete, and delete tasks.
 
 ## 2. Technologies
-- Java 8
-- Java Swing
+
+- Java 17
+- Selenium WebDriver 4.27.0
+- JUnit 5.10.2
 - Maven
-- JUnit 5
-- AssertJ Swing
+- Google Chrome
+- NetBeans IDE
 
-## 3. Main Features
-- View task dashboard
+## 3. Application Features
+
 - Add new tasks
-- Edit existing tasks
+- Validate empty task input
+- Mark tasks as completed
+- Move completed tasks to the bottom
 - Delete tasks
-- Search tasks
-- Filter tasks by status
+- Display task counter
+- Show validation and confirmation messages
 
-## 4. Automated Test Cases
-The project includes 6 automated GUI test cases:
+## 4. Automated Testing
 
-- TC01: Verify Dashboard
-- TC02: Add New Task
-- TC03: Search Existing Task
-- TC04: Edit Task
-- TC05: Delete Task
-- TC06: Search Non-existing Task
+The project includes 30 automated test cases covering:
 
-## 5. Run the Application
-Run `run-taskflow.bat` or execute the main class `TaskManagementApp`.
+- Task creation
+- Input validation
+- Task completion
+- Task deletion
+- Task counter
+- Task list management
 
-## 6. Run Automated Tests
-Run the following Maven command:
+## 5. Test Execution Results
 
-```bash
-mvn clean test
-```
+| Metric | Result |
+|---|---:|
+| Total Test Cases | 30 |
+| Passed | 30 |
+| Failed | 0 |
+| Errors | 0 |
+| Skipped | 0 |
 
-## 7. Test Results
-Latest successful test execution:
-- Tests run: 6
-- Failures: 0
-- Errors: 0
-- Skipped: 0
+**Test Result: 30/30 PASSED**
 
-All 6 automated test cases passed successfully.
+## 6. How to Run
+
+1. Open the project in NetBeans or import it as a Maven project.
+2. Make sure Java and Google Chrome are installed.
+3. Run the Maven test command:
+
+   `mvn test`
+
+4. Selenium WebDriver will launch Chrome and execute the automated tests.
+
+## 7. Author
+
+Software Testing Seminar Project
