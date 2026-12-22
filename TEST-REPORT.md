@@ -1,128 +1,84 @@
-\# TEST REPORT – TASKFLOW AUTOMATION TESTING
+# TEST EXECUTION REPORT
+## Web Application Testing with Selenium WebDriver
 
+### 1. Project Information
 
+- Project: To-do List Web Application
+- Testing Tool: Selenium WebDriver
+- Programming Language: Java
+- Testing Framework: JUnit 5
+- Build Tool: Maven
+- Browser: Google Chrome
 
-\## 1. Project Information
+### 2. Testing Objective
 
+The objective is to verify that the To-do List web application works correctly through automated browser testing.
 
+### 3. Test Scope
 
-\- \*\*Project:\*\* TaskFlow – Task Management Application
+The testing covers:
 
-\- \*\*Application Type:\*\* Java Swing Desktop Application
+- Adding new tasks
+- Input validation
+- Handling special characters and spaces
+- Completing and unchecking tasks
+- Moving completed tasks
+- Deleting tasks
+- Updating task counters
+- Maintaining the task list
 
-\- \*\*Testing Framework:\*\* AssertJ Swing
+### 4. Test Cases
 
-\- \*\*Test Framework:\*\* JUnit 5
-
-\- \*\*Build Tool:\*\* Maven
-
-\- \*\*Programming Language:\*\* Java 8
-
-
-
-\## 2. Testing Objectives
-
-
-
-The objective is to verify that the main functions of the TaskFlow application work correctly through automated GUI testing.
-
-
-
-The tests simulate user interactions with the application and verify the displayed results.
-
-
-
-\## 3. Test Environment
-
-
-
-| Component | Configuration |
-
+| ID | Test Case |
 |---|---|
+| TC01 | Add a new task |
+| TC02 | Add Mandarin vocabulary task |
+| TC03 | Add English worksheet task |
+| TC04 | Remove extra spaces from task name |
+| TC05 | Handle special characters |
+| TC06 | Add task containing numbers |
+| TC07 | Add a long task name |
+| TC08 | Reject whitespace-only task |
+| TC09 | Reject empty task |
+| TC10 | Display empty task error message |
+| TC11 | Clear error after valid input |
+| TC12 | Clear input after adding task |
+| TC13 | Add task using Enter key |
+| TC14 | Reject whitespace using Enter key |
+| TC15 | Mark task as completed |
+| TC16 | Move completed task to bottom |
+| TC17 | Uncheck a completed task |
+| TC18 | Keep counter unchanged after completion |
+| TC19 | Delete a task |
+| TC20 | Display delete confirmation |
+| TC21 | Delete a completed task |
+| TC22 | Delete selected task only |
+| TC23 | Verify task counter |
+| TC24 | Increase counter after adding task |
+| TC25 | Decrease counter after deleting task |
+| TC26 | Count completed tasks |
+| TC27 | Add task when another task is completed |
+| TC28 | Add task after deleting another task |
+| TC29 | Preserve existing tasks |
+| TC30 | Verify final task list |
 
-| Operating System | Windows |
+### 5. Test Execution Results
 
-| Java | JDK 8 |
+| Metric | Result |
+|---|---:|
+| Total Test Cases | 30 |
+| Passed | 30 |
+| Failed | 0 |
+| Errors | 0 |
+| Skipped | 0 |
+| Execution Time | 125.2 seconds |
 
-| IDE | NetBeans |
+**Overall Result: PASS (30/30)**
 
-| Build Tool | Maven |
+### 6. Conclusion
 
-| GUI Automation | AssertJ Swing |
+All 30 automated test cases passed successfully.
 
-| Test Framework | JUnit 5 |
+The test execution confirmed that the main functions of the To-do List web application operated as expected under the tested scenarios.
 
-
-
-\## 4. Test Execution Results
-
-
-
-| Test ID | Test Scenario | Result |
-
-|---|---|---|
-
-| TC01 | Verify Dashboard | PASS |
-
-| TC02 | Add New Task | PASS |
-
-| TC03 | Search Existing Task | PASS |
-
-| TC04 | Edit Task | PASS |
-
-| TC05 | Delete Task | PASS |
-
-| TC06 | Search Non-existing Task | PASS |
-
-
-
-\## 5. Test Summary
-
-
-
-\- Total test cases: 6
-
-\- Passed: 6
-
-\- Failed: 0
-
-\- Errors: 0
-
-\- Skipped: 0
-
-
-
-\*\*Overall Result: PASS\*\*
-
-
-
-All six automated GUI test cases passed successfully in the latest recorded test execution.
-
-
-
-\## 6. Test Execution Command
-
-
-
-```bash
-
-mvn clean test
-
-```
-
-
-
-\## 7. Conclusion
-
-
-
-The automated GUI tests verified the main task management functions of the TaskFlow application.
-
-
-
-The test results indicate that the tested functions operated as expected in the recorded test environment.
-
-
-
-Further performance testing is required to evaluate application responsiveness and event handling under different workloads.
-
+Selenium WebDriver successfully automated browser interactions and verified the application behavior.
